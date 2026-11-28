@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="banner-anim.svg" alt="Serdar Kürkçüoğlu: Translator, Editor and SEO Specialist, learning to code at 42 Istanbul" width="100%"></a>
+  <a href="#"><img src="banner-42.svg" alt="Serdar Kürkçüoğlu: Translator, Editor and SEO Specialist, learning to code at 42 Şeker Han Istanbul" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 For years my job was moving meaning from one language to another. English in, Turkish out, and somewhere in between, making sure nothing got lost. Then I got curious about the other kind of language, the one machines read.
 
-So now I'm at **42 Istanbul**, writing C with no teachers, no lectures and no shortcuts. Just projects, peers and a lot of `segfault`s. It turns out translation and programming have more in common than I expected: both punish ambiguity, and both are about saying exactly what you mean.
+So now I'm at **42 Şeker Han Istanbul**, writing C with no teachers, no lectures and no shortcuts. Just projects, peers and a lot of `segfault`s. It turns out translation and programming have more in common than I expected: both punish ambiguity, and both are about saying exactly what you mean.
 
 ### About me
 
