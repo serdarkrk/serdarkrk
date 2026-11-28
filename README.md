@@ -23,6 +23,3 @@ So now I'm at **42 Istanbul**, writing C with no teachers, no lectures and no sh
 - Working through the 42 Common Core in C
 - Learning Python on the side
 - Looking for roles where words, content and code meet
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-serdarkrk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serdarkrk/)
-[![Email](https://img.shields.io/badge/Email-serdarkrkoglu%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:serdarkrkoglu@gmail.com)
